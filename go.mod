@@ -1,4 +1,4 @@
-module github.com/kluisz/k8s
+module github.com/navacloud/k8s
 
 go 1.24.2
 
